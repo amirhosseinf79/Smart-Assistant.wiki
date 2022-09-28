@@ -1,1 +1,1 @@
-**All ©Copyright Reserved**
+**All ©Copyright Reserved.**
