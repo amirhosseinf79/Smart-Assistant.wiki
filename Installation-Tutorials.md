@@ -4,8 +4,8 @@ Thank you for using My Project :)
 To use this application you should register an account on **[my-smart.ddns.net](http://my-smart.ddns.net)**.
 
 # Installation:
-1. Download Application from **[here](https://github.com/amirhosseinf79/Smart-Assistant/releases/latest)**
-2. When you Start the application you'll see this windows:<br>
+> 1. **Download** Application from **[here](https://github.com/amirhosseinf79/Smart-Assistant/releases/latest)**
+> 2. When you Start the application you'll see this windows:<br>
 ![image](https://user-images.githubusercontent.com/83694528/192865329-51936e45-9c66-4384-b8a3-3c7a7c9cab2e.png)
 
 > if you have an account enter your username and password.<br>
