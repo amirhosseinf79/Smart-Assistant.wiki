@@ -18,4 +18,4 @@ To use this application you should register an account on **[my-smart.ddns.net](
 > ![image](https://user-images.githubusercontent.com/83694528/192868472-0599f659-9002-4ec6-9b73-133640a21d79.png)
 > > Done! Now you can command your assistant to perform some useful action for you :)
 > > > I'm working on Voice command to bring it as soon as possible. <br>
-> > **You can read Abilities of Smart on main **[Main Site](http://my-smart.ddns.net)** or **[Here](http://google.com)****
+> > **You can read Abilities of Smart on main **[Main Site](http://my-smart.ddns.net)** or **[Here](https://github.com/amirhosseinf79/Smart-Assistant/wiki/Commands-List)****
