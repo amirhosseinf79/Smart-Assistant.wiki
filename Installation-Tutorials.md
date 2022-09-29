@@ -7,7 +7,7 @@ To use this application you'll need to register an account on **[my-smart.ddns.n
 1. **Download** Application **[here](https://github.com/amirhosseinf79/Smart-Assistant/releases/latest)**
 2. When you Start the application you'll see this window:
 >![image](https://user-images.githubusercontent.com/83694528/192865329-51936e45-9c66-4384-b8a3-3c7a7c9cab2e.png)
-> > if you have an account enter your username and password.
+> > if you have an account enter your username and password. <br>
 > > For the first time you use the app, you must setup some paths like Your **Media Paths**, **Media Player App** and **IDM path**. <br>
 > > **NOTE that if you've already installed those apps on the Default Path address, Smart may locate them automatically.** <br>
 > > > **Media Paths** is your Media(movies and music) folder address that you grant access to App to scan them just for playing media. <br>
