@@ -8,7 +8,7 @@ To use this application you'll need to register an account on **[my-smart.ddns.n
 2. When you Start the application you'll see this window:
 >![image](https://user-images.githubusercontent.com/83694528/192865329-51936e45-9c66-4384-b8a3-3c7a7c9cab2e.png)
 > > if you have an account enter your username and password. <br>
-> > For the first time you use the app, you must setup some paths like Your **Media Paths**, **Media Player App** and **IDM path**. <br>
+> > For the first time you use the app, you must setup some paths For using media and downloading features. <br>
 > > **NOTE that if you've already installed those apps on the Default Path address, Smart may locate them automatically.** <br>
 > > > **Media Paths** is your Media(movies and music) folder address that you grant access to App to scan them just for playing media. <br>
 > > > **Media Player App** is your payer for playing Medias (I recommend you to use POT Player [Download here](https://soft98.ir/multi-media/player/2438-potplayer.html)) <br>
