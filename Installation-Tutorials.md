@@ -1,7 +1,7 @@
 Thank you for using My Project :)
 
 # Before Installation
-To use this application you'll need to register an account on **[my-smart.ddns.net](http://my-smart.ddns.net)**.
+To use this application you'll need to register an account on **[my-smart.ddns.net](https://my-smart.ddns.net)**.
 
 # Installation:
 1. **Download** Application **[here](https://github.com/amirhosseinf79/Smart-Assistant/releases/latest)**
