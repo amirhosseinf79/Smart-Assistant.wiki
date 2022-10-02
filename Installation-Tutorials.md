@@ -8,9 +8,15 @@ To use this application you'll need to register an account on **[my-smart.ir](ht
 2. When you Start the application you'll see this window:
 >![image](https://user-images.githubusercontent.com/83694528/192865329-51936e45-9c66-4384-b8a3-3c7a7c9cab2e.png)
 > > if you have an account enter your username and password. <br>
+> > ## Newer Versions
+> > For the first time you use the app, you must setup some paths For using medias. <br>
+> > * **Media Paths** is your Media folder addresses that you grant access App to scan them just for playing media. <br>
+> > * For Downloading items from the internet you just need to install **I**nternet **D**ownload **M**anager. ([Download here](https://soft98.ir/internet/download-manager/4-internet-download-manager-4.html)) <br>
+> > (Just make sure to "create shortcut menu" option in IDM installation)
+> > ## versions older than v1.1.1
 > > For the first time you use the app, you must setup some paths For using media and downloading features. <br>
 > > **NOTE that if you've already installed those apps on the Default Path address, Smart may locate them automatically.** <br>
-> > > **Media Paths** is your Media folder addresses that you grant access to App to scan them just for playing media. <br>
+> > > **Media Paths** is your Media folder addresses that you grant access App to scan them just for playing media. <br>
 > > > **Media Player App** is an app for playing Medias (I recommend you to use POT Player [Download here](https://soft98.ir/multi-media/player/2438-potplayer.html)) <br>
 > > > **IDM path** is Internet Download Manager to automatically download files from internet ([Download here](https://soft98.ir/internet/download-manager/4-internet-download-manager-4.html)) <br>
 > > > **Voice Model** is an optional setting that allows you to choose your assistant Voice.
