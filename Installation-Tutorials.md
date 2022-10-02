@@ -10,9 +10,9 @@ To use this application you'll need to register an account on **[my-smart.ir](ht
 > > if you have an account enter your username and password. <br>
 > > ## Newer Versions
 > > For the first time you use the app, you must setup some paths For using medias. <br>
-> > * **Media Paths** is your Media folder addresses that you grant access App to scan them just for playing media. <br>
-> > * **Voice Model** is an optional setting that allows you to choose your assistant Voice.
-> > * For Downloading items from the internet you just need to install **I**nternet **D**ownload **M**anager. ([Download here](https://soft98.ir/internet/download-manager/4-internet-download-manager-4.html)) <br>
+> > > **Media Paths** is your Media folder addresses that you grant access App to scan them just for playing media. <br>
+> > > **Voice Model** is an optional setting that allows you to choose your assistant Voice.
+> > > For Downloading items from the internet you just need to install **I**nternet **D**ownload **M**anager. ([Download here](https://soft98.ir/internet/download-manager/4-internet-download-manager-4.html)) <br>
 > > (Just make sure to "create shortcut menu" option in IDM installation)
 > > ## Versions older than v1.1.1
 > > For the first time you use the app, you must setup some paths For using media and downloading features. <br>
