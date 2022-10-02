@@ -11,7 +11,7 @@ To use this application you'll need to register an account on **[my-smart.ddns.n
 > > For the first time you use the app, you must setup some paths For using media and downloading features. <br>
 > > **NOTE that if you've already installed those apps on the Default Path address, Smart may locate them automatically.** <br>
 > > > **Media Paths** is your Media(movies and music) folder address that you grant access to App to scan them just for playing media. <br>
-> > > **Media Player App** is your payer for playing Medias (I recommend you to use POT Player [Download here](https://soft98.ir/multi-media/player/2438-potplayer.html)) <br>
+> > > **Media Player App** is an app for playing Medias (I recommend you to use POT Player [Download here](https://soft98.ir/multi-media/player/2438-potplayer.html)) <br>
 > > > **IDM path** is Internet Download Manager to automatically download files from internet ([Download here](https://soft98.ir/internet/download-manager/4-internet-download-manager-4.html)) <br>
 > > > **Voice Model** is an optional setting that allows you to choose your assistant Voice.
 3. After the first Setup and click on Login Button, you'll see this window:<br>
