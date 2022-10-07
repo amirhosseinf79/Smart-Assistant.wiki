@@ -7,8 +7,13 @@
 > 1. **what's my [object] [subject]** - _Example_. what's my favorite foods
 > 1. **remove [value] from my [object] [subject]** - _Example_. - remove pizza from my favorite foods
 > 1. **remove my [object] [subject]** - _Example_. remove my favorite food
+> > And more...
+
+###
 > 1. **remind me to [subject]** - _Example_. remind me to play avengers
-> > And much more...
+> 1. **remind me to [subject] at [time]** - _Example_. remind me to play avengers at 10 pm
+> 1. **remind me to [subject] [time] later** - _Example_. remind me to search google 30 minutes later
+> > And more...
 
 ### Internet Access
 > 1. **tell me about [subject]** - _Example_. tell me about Paris
