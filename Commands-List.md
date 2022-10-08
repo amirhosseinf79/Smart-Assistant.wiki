@@ -29,8 +29,9 @@
 > 1. **close (current app)** - _Example_. close
 > 1. **open [program]** - _Example_. open telegram
 > 1. **play [media]** - _Example_. play matrix
-> 1. **send a message (on telegram)(soon)**
-> 1. **send [text] to [user] (on telegram)** - _Example_. send I'm at home to mother
+> 1. **send a message (on telegram)**
+> 1. **send [text] to [user]** - _Example_. send I'm at home to David
+> 1. **send [text] to [user] (on telegram)** - _Example_. send I'm at home to mother on telegram
 
 ### Media Suggestion
 > 1. **suggest a movie**
